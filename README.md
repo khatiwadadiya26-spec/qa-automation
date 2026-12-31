@@ -1,4 +1,4 @@
-# Secure Automated API Testing Pipeline
+# Secure Automated API Testing Pipeline!
 
 ## 1. Project Overview
 
